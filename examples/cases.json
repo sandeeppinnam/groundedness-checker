@@ -1,0 +1,32 @@
+[
+  {
+    "name": "supported-case",
+    "reference": "Customers can return unused products within 30 days of delivery. Refunds are processed within 7 business days.",
+    "answer": "Customers can return unused products within 30 days of delivery. Refunds are processed within 7 business days.",
+    "expected_claims": [
+      {"text": "Customers can return unused products within 30 days of delivery.", "verdict": "supported"},
+      {"text": "Refunds are processed within 7 business days.", "verdict": "supported"}
+    ],
+    "expected_overall": "supported"
+  },
+  {
+    "name": "unsupported-case",
+    "reference": "Premium subscribers receive priority email support. Monthly subscriptions can be cancelled at any time.",
+    "answer": "Premium subscribers receive free technical support through video calls.",
+    "expected_claims": [
+      {"text": "Premium subscribers receive free technical support through video calls.", "verdict": "unsupported"}
+    ],
+    "expected_overall": "unsupported"
+  },
+  {
+    "name": "partially-supported-case",
+    "reference": "All electronic products come with a 12-month warranty. The warranty covers manufacturing defects.",
+    "answer": "All electronic products come with a 12-month warranty. The warranty covers accidental damage. The warranty covers manufacturing defects.",
+    "expected_claims": [
+      {"text": "All electronic products come with a 12-month warranty.", "verdict": "supported"},
+      {"text": "The warranty covers accidental damage.", "verdict": "unsupported"},
+      {"text": "The warranty covers manufacturing defects.", "verdict": "supported"}
+    ],
+    "expected_overall": "partially_supported"
+  }
+]
